@@ -1,0 +1,24 @@
+Cargo.toml
+  s_6b09d83522c510::t_b85053a3576cab 3
+README.md
+  s_6b09d83522c510::t_39185ac0d8ff91 24
+  s_6b09d83522c510::t_edb4b023400633 134
+Cargo.lock
+  s_6b09d83522c510::t_b3ab34130912a1 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4de6136d34a91589c5bdfc5927ef670932f4e227",
+  "prompts": {},
+  "sessions": {
+    "s_6b09d83522c510": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "667a11e4-da3f-4092-b590-2b6ea8f64b1e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
