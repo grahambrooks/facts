@@ -21,7 +21,7 @@ Add to `Cargo.toml`. The crate is published as `fact-tests` (the `facts` name wa
 
 ```toml
 [dev-dependencies]
-facts = { package = "fact-tests", version = "0.0.1" }
+facts = { package = "fact-tests", version = "0.0.7" }
 ```
 
 ## The arrow
@@ -131,7 +131,7 @@ The blanket impl `impl<T: PartialEq + Debug> Checker<T> for T` handles equality 
 
 ## Status
 
-`0.0.1` — experimental. API may change. See [`design.md`](design.md) for the longer-form design.
+`0.0.7` — experimental. API may change. See [`design.md`](design.md) for the longer-form design.
 
 ## License
 

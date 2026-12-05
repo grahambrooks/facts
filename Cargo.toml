@@ -1,6 +1,6 @@
 [package]
 name = "fact-tests"
-version = "0.0.2"
+version = "0.0.7"
 edition = "2024"
 rust-version = "1.100.1"
 description = "Midje-inspired testing for Rust. Assertions as facts."
